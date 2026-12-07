@@ -7,7 +7,7 @@ const testimonials = [
     {
         quote: "Antes perdía medio sábado sumando kilos y restando adelantos. Con RECCON, en 5 minutos tengo la planilla lista y sin errores. ¡Es una bendición!",
         author: "Don Ricardo Gómez",
-        role: "Dueño de Finca El Oasis",
+        role: "Dueño de la finca El Oasis",
         location: "Antioquia"
     },
     {

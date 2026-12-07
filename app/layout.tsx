@@ -8,7 +8,7 @@ const _inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const _playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-playfair' })
 
 export const metadata: Metadata = {
-  title: 'RECCON - Recolección y Contabilidad',
+  title: 'RECCON - Recolección y contabilidad',
   description:
     'Controla tu cosecha de café con precisión y sin complicaciones. Registro digital, cálculo automático de pagos y reportes Excel.',
   generator: 'v0.app',

@@ -6,7 +6,7 @@ import { Download, UserPlus, FileText, ArrowRight } from "lucide-react"
 const steps = [
     {
         number: "01",
-        title: "Descarga la App",
+        title: "Descarga la app",
         desc: "Búscala en Google Play Store. Es liviana y se instala en segundos en cualquier celular Android.",
         icon: Download,
         color: "bg-blue-500",

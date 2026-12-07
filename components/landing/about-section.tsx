@@ -12,16 +12,16 @@ import IconWa from "../../public/images/icons/about/ic-whatssapp.png"
 const milestones = [
   {
     id: 1,
-    title: "Génesis de la Idea",
+    title: "Génesis de la idea",
     description: "Todo comenzó con una visión: digitalizar el campo colombiano para empoderar al caficultor.",
     icon: Lightbulb,
     color: "from-amber-400 to-orange-500",
-    label: "El Comienzo",
+    label: "El comienzo",
     image: "https://images.unsplash.com/photo-1500353391678-d7b57979d6d2?q=80&w=1000&auto=format&fit=crop"
   },
   {
     id: 2,
-    title: "Semillero de Innovación",
+    title: "Semillero de innovación",
     description: "Entramos a un semillero de investigación donde validamos la estructura técnica de RECCON.",
     icon: GraduationCap,
     color: "from-blue-400 to-indigo-600",
@@ -30,7 +30,7 @@ const milestones = [
   },
   {
     id: 3,
-    title: "Clasificación Internacional",
+    title: "Clasificación internacional",
     description: "Participamos en el XXV Encuentro Nacional y XIX Internacional de Semilleros de Investigación (RedCOLSI), logrando la clasificación a nivel internacional.",
     icon: Trophy,
     color: "from-yellow-400 to-amber-600",
@@ -39,8 +39,8 @@ const milestones = [
   },
   {
     id: 4,
-    title: "Orgullo Huilense",
-    description: "Obtuvimos el 2do lugar en Emprenfest, la feria de emprendimiento de la Gobernación del Huila, consolidándonos como un motor regional.",
+    title: "Orgullo huilense",
+    description: "Obtuvimos el 2.º lugar en Emprenfest, la feria de emprendimiento de la Gobernación del Huila, consolidándonos como un motor regional.",
     icon: Award,
     color: "from-emerald-400 to-teal-600",
     label: "Emprenfest",
@@ -63,7 +63,7 @@ export function AboutSection() {
       href: "https://www.facebook.com/profile.php?id=61550862172662&mibextid=ZbWKwL",
     },
     {
-      name: "Tik Tok",
+      name: "TikTok",
       icon: IconTik,
       color: "bg-[#000000]",
       hover: "hover:bg-slate-900",
@@ -203,7 +203,7 @@ export function AboutSection() {
             <div className="mb-6 flex items-center gap-3">
               <div className="h-1 w-12 rounded-full bg-brand" />
               <span className="text-sm font-black tracking-[0.2em] text-brand uppercase">
-                Nuestra Historia
+                Nuestra historia
               </span>
             </div>
 
@@ -258,7 +258,7 @@ export function AboutSection() {
             <div className="mt-12 grid grid-cols-2 gap-6">
               {[
                 { icon: Shield, text: "Seguridad Garantizada" },
-                { icon: Heart, text: "Pasión por el Café" }
+                { icon: Heart, text: "Pasión por el café" }
               ].map((item) => (
                 <div key={item.text} className="flex items-center gap-3 text-slate-900 font-bold">
                   <div className="h-10 w-10 rounded-xl bg-brand/10 flex items-center justify-center text-brand">

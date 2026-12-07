@@ -94,9 +94,9 @@ export function Hero() {
           </h1>
 
           <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground lg:mx-0">
-            Registro digital de tus recolecciones de café de manera rápida y a mantener una contabilidad
-            precisa de tus gastos de una manera sencilla, al alcance de un dispositivo que te ayuda a
-            llevar un historial de tus recolecciones. Todo en una sola app.
+            Registra tus recolecciones de café de forma rápida y lleva una contabilidad precisa de
+            tus gastos de manera sencilla, desde un dispositivo que te ayuda a mantener el historial
+            de tus recolecciones. Todo en una sola app.
           </p>
 
           <div className="flex flex-col items-center gap-4 sm:flex-row lg:justify-start">
@@ -128,7 +128,7 @@ export function Hero() {
               href="#funciones"
               className="inline-flex h-[60px] items-center justify-center rounded-xl border-2 border-brand/20 bg-white/50 px-8 text-base font-bold text-brand backdrop-blur-sm transition-all hover:border-brand/40 hover:shadow-current/20"
             >
-              Explorar Funciones
+              Explorar funciones
             </motion.a>
           </div>
         </motion.div>

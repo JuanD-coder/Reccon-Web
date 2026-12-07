@@ -91,7 +91,7 @@ export function ContactSection() {
                 <Sparkles size={100} className="text-[#facc15]" />
               </div>
               <p className="text-slate-600 font-medium italic relative z-10">
-                "Nuestra misión es empoderar al campo colombiano con tecnología que hable su mismo idioma: Sencilla, robusta y eficiente."
+                "Nuestra misión es empoderar al campo colombiano con tecnología que hable su mismo idioma: sencilla, robusta y eficiente."
               </p>
             </motion.div>
           </motion.div>
@@ -118,13 +118,13 @@ export function ContactSection() {
                     required
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    placeholder="Ej. Juan Valdéz"
+                    placeholder="Ej. Juan Valdez"
                     className="w-full px-6 py-4 rounded-2xl bg-slate-50 border border-slate-200 focus:border-brand focus:ring-4 focus:ring-brand/5 outline-none transition-all font-bold text-slate-950 placeholder:text-slate-300"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-sm font-black text-slate-400 uppercase tracking-widest mb-3 px-1">Correo Electrónico</label>
+                  <label className="block text-sm font-black text-slate-400 uppercase tracking-widest mb-3 px-1">Correo electrónico</label>
                   <input
                     type="email"
                     required
@@ -158,11 +158,11 @@ export function ContactSection() {
                     }`}
                 >
                   {submitted ? (
-                    <>¡Mensaje Enviado!</>
+                    <>¡Mensaje enviado!</>
                   ) : (
                     <>
                       <Send size={22} strokeWidth={3} />
-                      Enviar Mensaje
+                      Enviar mensaje
                     </>
                   )}
                 </motion.button>

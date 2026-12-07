@@ -43,7 +43,7 @@ export function Navbar() {
               RECCON
             </span>
             <span className="hidden text-[10px] uppercase tracking-[0.15em] text-slate-800 sm:block mt-1">
-              Recolección y Contabilidad
+              Recolección y contabilidad
             </span>
           </div>
         </a>
@@ -77,7 +77,7 @@ export function Navbar() {
         <button
           className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white border border-slate-200 text-slate-950 shadow-sm md:hidden"
           onClick={() => setMobileOpen(!mobileOpen)}
-          aria-label={mobileOpen ? "Cerrar menu" : "Abrir menu"}
+          aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
         >
           {mobileOpen ? <X size={20} strokeWidth={3} /> : <Menu size={20} strokeWidth={3} />}
         </button>

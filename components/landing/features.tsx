@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils"
 const features = [
   {
     icon: Smartphone,
-    title: "Registros Digitales",
+    title: "Registros digitales",
     desc: "Anota tus recolecciones en segundos directamente desde el celular. Olvida los cuadernos perdidos y la letra ilegible.",
     Decoration: CoffeeBean,
     color: "emerald",
@@ -16,7 +16,7 @@ const features = [
   },
   {
     icon: WifiOff,
-    title: "Funciona sin Internet",
+    title: "Funciona sin internet",
     desc: "En el campo la señal falla, pero RECCON no. Registra todo offline y la app sincroniza cuando vuelvas a tener señal.",
     Decoration: CoffeeLeaf,
     color: "amber",
@@ -24,7 +24,7 @@ const features = [
   },
   {
     icon: BarChart3,
-    title: "Cuentas Claras",
+    title: "Cuentas claras",
     desc: "El sistema suma los kilos y calcula los pagos de cada recolector automáticamente. Sin calculadoras, sin errores.",
     Decoration: CoffeeCherries,
     color: "red",

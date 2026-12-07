@@ -6,12 +6,12 @@ import { Smartphone, Users, ShieldCheck } from "lucide-react"
 const stats = [
     {
         icon: Users,
-        label: "+100 Caficultores",
+        label: "+100 caficultores",
         subtext: "ya confían en RECCON",
     },
     {
         icon: Smartphone,
-        label: "Sin coneccion a internet",
+        label: "Sin conexión a internet",
         subtext: "Diseñado para el campo",
     },
     {
