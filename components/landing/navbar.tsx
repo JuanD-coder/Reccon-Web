@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, UserCircle2 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
-import Logo from "../../public/images/reccon_LOGO_Icon.svg";
+import Logo from "../../public/images/reccon-logo.webp";
 
 const navLinks = [
   { label: "Inicio", href: "#hero" },

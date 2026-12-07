@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import GooglePlayIcon from "../../public/images/icons/ic-google-play.png"
-import HeroBanner from "../../public/images/background/hero-banner.png"
+import HeroBanner from "../../public/images/background/hero-banner.webp"
 
 import { motion } from "framer-motion"
 import { ArrowDown } from "lucide-react"
@@ -43,7 +43,7 @@ export function Hero() {
           <div className="relative">
             <Image
               src={HeroBanner}
-              alt="App Interface"
+              alt="Paisaje de montañas cafeteras"
               width={650}
               height={640}
               sizes="(max-width: 768px) 100vw, 50vw"

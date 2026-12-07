@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
-import Logo from "../../public/images/reccon_LOGO_Icon.svg"
+import Logo from "../../public/images/reccon-logo.webp"
 
 // Reutilizamos los iconos de redes sociales de la sección Acerca de
 import IconFb from "../../public/images/icons/about/ic-facebook.png"
@@ -48,7 +48,7 @@ export function Footer() {
               </motion.div>
               <div className="flex flex-col">
                 <span className="text-2xl font-bold tracking-[0.05em] text-slate-950 leading-none">RECCON</span>
-                <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-slate-600">Recoleccion y Contabilidad</span>
+                <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-slate-600">Recolección y contabilidad</span>
               </div>
             </a>
             <p className="text-black text-base leading-relaxed">
